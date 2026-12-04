@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Donghive AFK Guardian</string>
+    <string name="accessibility_description">Mengizinkan Guardian melakukan ketukan otomatis pada layar setelah verifikasi episode selesai.</string>
+</resources>

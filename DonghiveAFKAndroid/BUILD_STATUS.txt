@@ -1,0 +1,8 @@
+BUILD STATUS
+
+This package contains Android source code and a GitHub Actions workflow to build a debug APK in the cloud.
+The APK has NOT yet been compiled or tested on a physical Android 16 device.
+
+To build without Android Studio, upload the project contents (including .github/workflows/build-apk.yml) to a GitHub repository, then run the workflow from the Actions tab. See BUILD_APK_FROM_PHONE.md.
+
+Do not treat the first APK as production-ready until the screen detector has been tested on the actual Donghive Android player UI. The app is designed to refuse Next taps unless its five-control and progress-bar checks pass.
